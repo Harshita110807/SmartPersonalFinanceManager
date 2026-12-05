@@ -1,0 +1,16 @@
+# Compiled output
+out/
+bin/
+*.class
+
+# Exported reports
+exports/
+
+# OS & IDE files
+.DS_Store
+*.iml
+.idea/
+.settings/
+.classpath
+.project
+*.log
